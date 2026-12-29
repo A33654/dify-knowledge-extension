@@ -37,7 +37,7 @@ jobs:
 
       # Codecov combines the shard uploads under the same commit and web flag.
       - name: Report coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: web/coverage/coverage-final.json
           disable_search: true
@@ -73,7 +73,7 @@ jobs:
         run: vp test run --project browser --silent=passed-only --coverage
 
       - name: Report browser coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: web/coverage/coverage-final.json
           disable_search: true
@@ -131,7 +131,7 @@ jobs:
           retention-days: 7
 
       - name: Report coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: packages/dify-ui/coverage/coverage-final.json
           disable_search: true
